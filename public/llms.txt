@@ -1,0 +1,15 @@
+# Bhavya's Desk
+
+> An interactive portfolio you explore like a real workspace — projects, notes, ideas and achievements presented as objects on a virtual desk.
+
+Bhavya's Desk is a creative portfolio site by Bhavya Chokshi. Instead of a traditional scrolling page, visitors interact with a stylized desk: open the laptop for projects, flip through a notebook of field notes, read scattered papers, tap the phone for contact info, and browse polaroids for achievements.
+
+## Pages
+
+- [Home](/): The interactive desk — entry point to all projects, notes, and contact info.
+
+## Contact
+
+- Email: bhavyadevelops@gmail.com
+- GitHub: https://github.com/bhavyadevelops
+- LinkedIn: https://www.linkedin.com/in/bhavya-chokshi369
